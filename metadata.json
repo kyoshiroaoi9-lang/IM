@@ -1,0 +1,6 @@
+
+{
+  "name": "BSCS Attendance System",
+  "description": "A comprehensive full-stack attendance tracking system for the BSCS department with role-based access, network discovery, and data exports.",
+  "requestFramePermissions": []
+}
